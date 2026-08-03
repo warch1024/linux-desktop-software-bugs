@@ -1,5 +1,4 @@
 # Linux Mint 下钉钉上传/下载文件崩溃的排查与修复
-
 ## 背景
 
 这次问题发生在 Linux Mint / Ubuntu 24.04 系列环境中，安装的是钉钉 Linux `.deb` 版本：
